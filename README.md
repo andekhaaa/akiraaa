@@ -20,7 +20,6 @@
 
 <h2>Will you be my Valentine? 💖</h2>
 
-</div>
 <div align="center" style="overflow:hidden; white-space:nowrap;">
   <div style="
     display:inline-block;
@@ -37,6 +36,3 @@
   to { transform: translateX(-100%); }
 }
 </style>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Happy+Valentine's+Day!;You+are+my+favorite+commit+❤️&center=true&width=450">
-</p>
